@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convert JPG, PNG and WebP images — Plainframe</title>
+  <meta name="description" content="Convert JPG to PNG, PNG to JPG, or anything to WebP. Quality control for JPG and WebP, batch of up to 20 files, 25 MB each, in your browser.">
+  <link rel="canonical" href="https://plainframe.pages.dev/convert/">
+  <link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/convert/">
+  <link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/convert/">
+  <link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/convert/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plainframe">
+  <meta property="og:title" content="Convert JPG, PNG and WebP images — Plainframe">
+  <meta property="og:description" content="Convert JPG to PNG, PNG to JPG, or anything to WebP. Quality control for JPG and WebP, batch of up to 20 files, 25 MB each, in your browser.">
+  <meta property="og:url" content="https://plainframe.pages.dev/convert/">
+  <meta property="og:image" content="https://plainframe.pages.dev/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Plainframe: a square frame mark on an off-white field">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="ar_AR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121410" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/shared.js" defer></script>
+  <script src="/assets/js/convert.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17"/><rect x="9.5" y="9.5" width="5" height="5" fill="currentColor" stroke="none"/></svg>
+        <span>Plainframe</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/compress/">Compress</a>
+        <a href="/resize/">Resize</a>
+        <a href="/crop/">Crop</a>
+        <a href="/convert/" aria-current="page">Convert</a>
+      </nav>
+      <a class="lang-switch" href="/ar/convert/" hreflang="ar" lang="ar">العربية</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <p class="eyebrow">Convert</p>
+        <h1>Convert images between JPG, PNG and WebP</h1>
+        <p class="lede">Pick an output format and convert one file or twenty. JPG and WebP take a quality setting; PNG is always lossless. Transparent areas become white in JPG. Files up to 25 MB, processed in this tab.</p>
+      </div>
+      <section class="panel" data-tool="convert" aria-label="Tool">
+        <div class="dropzone" data-drop>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 16.5V4"/><path d="M7.5 8.5L12 4l4.5 4.5"/><path d="M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg>
+          <p class="drop-title">Drop images here</p>
+          <p class="drop-hint">JPG, PNG or WebP · up to 25 MB each · 20 files</p>
+          <button class="btn btn-secondary" type="button" data-pick>Choose files</button>
+          <input class="visually-hidden" type="file" data-files accept="image/jpeg,image/png,image/webp" multiple>
+        </div>
+        <div class="controls controls-split">
+          <fieldset>
+            <legend>Output</legend>
+            <div class="field">
+              <label for="convert-format">Convert to</label>
+              <select id="convert-format" data-format>
+                <option value="image/webp">WebP</option>
+                <option value="image/png">PNG</option>
+                <option value="image/jpeg">JPEG (JPG)</option>
+              </select>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Quality</legend>
+            <div class="field" data-quality-field>
+              <label for="convert-quality">Quality (JPG and WebP) <output for="convert-quality" data-quality-output>90%</output></label>
+              <input type="range" id="convert-quality" data-quality min="10" max="100" step="5" value="90">
+              <p class="hint">Applied to JPG and WebP. PNG output is lossless and ignores this value.</p>
+            </div>
+          </fieldset>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-run disabled>Convert files</button>
+          <button class="btn btn-secondary" type="button" data-clear disabled>Clear</button>
+          <span class="file-facts" data-selection aria-live="polite"></span>
+        </div>
+        <div class="progress-block">
+          <div class="progress" data-progress role="progressbar" aria-label="Processing progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden>
+            <span class="progress-fill" data-progress-fill></span>
+          </div>
+          <p class="progress-text" data-progress-text hidden></p>
+        </div>
+        <p class="status" data-status role="status" aria-live="polite"></p>
+        <p class="status status-error" data-error role="alert" hidden></p>
+        <section class="results" data-results hidden aria-label="Results">
+          <div class="results-head">
+            <h3>Results</h3>
+            <p class="results-summary" data-summary></p>
+            <button class="btn btn-quiet" type="button" data-download-all hidden>Download all</button>
+          </div>
+          <ul class="filelist" data-list></ul>
+        </section>
+      </section>
+      <section class="section" aria-labelledby="steps-heading">
+        <div class="section-head">
+          <h2 id="steps-heading">How to use it</h2>
+        </div>
+        <ol class="steps">
+          <li>Add files by dropping them on the panel, or with Choose files.</li>
+          <li>Choose the output format: PNG, JPG or WebP.</li>
+          <li>Set the quality for JPG and WebP. 0.9 keeps fine detail.</li>
+          <li>Press Convert files, then download each file.</li>
+        </ol>
+      </section>
+      <section class="section" aria-labelledby="faq-heading">
+        <div class="section-head">
+          <h2 id="faq-heading">Questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Which format should I choose?</summary>
+            <div class="faq-body"><p>PNG for screenshots, diagrams and anything with text or transparency. JPG for photographs that have to be small. WebP for photographs on the web, where it is usually smaller than JPG at the same quality.</p></div>
+          </details>
+          <details>
+            <summary>What happens to transparency in a JPG?</summary>
+            <div class="faq-body"><p>JPG cannot store transparency, so transparent areas are filled with white rather than black.</p></div>
+          </details>
+          <details>
+            <summary>Is the quality slider used for PNG?</summary>
+            <div class="faq-body"><p>No. PNG is lossless and the browser ignores the value. The slider applies to JPG and WebP only.</p></div>
+          </details>
+          <details>
+            <summary>Is the file uploaded to convert it?</summary>
+            <div class="faq-body"><p>No. The conversion uses the Canvas API in your browser. The file is read from your disk and the new file is written back to your disk.</p></div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="/">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17"/><rect x="9.5" y="9.5" width="5" height="5" fill="currentColor" stroke="none"/></svg>
+          <span>Plainframe</span>
+        </a>
+        <p>Image tools that run in your browser. Files never leave your device.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">Tools</h2>
+        <ul class="footer-list">
+          <li><a href="/compress/">Compress</a></li>
+          <li><a href="/resize/">Resize</a></li>
+          <li><a href="/crop/">Crop</a></li>
+          <li><a href="/convert/">Convert</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Site</h2>
+        <ul class="footer-list">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p dir="ltr">© 2026 Plainframe</p>
+      <p>No accounts. No uploads. No analytics.</p>
+    </div>
+  </footer>
+</body>
+</html>

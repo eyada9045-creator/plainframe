@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://plainframe.pages.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/compress/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/compress/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/compress/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/compress/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/compress/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/compress/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/compress/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/compress/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/resize/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/resize/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/resize/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/resize/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/resize/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/resize/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/resize/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/resize/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/crop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/crop/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/crop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/crop/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/crop/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/crop/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/crop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/crop/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/convert/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/convert/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/convert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/convert/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/convert/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/convert/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/convert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/convert/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/privacy/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/terms/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/terms/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/about/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/about/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/about/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/contact/"/>
+  </url>
+  <url>
+    <loc>https://plainframe.pages.dev/ar/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/contact/"/>
+  </url>
+</urlset>

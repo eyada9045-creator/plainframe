@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تغيير مقاس الصورة بالبكسل أو بالنسبة | Plainframe</title>
+  <meta name="description" content="حدّد عرضًا وارتفاعًا بالبكسل أو نسبة مئوية، مع تثبيت نسبة الأبعاد افتراضيًا ومقاسات جاهزة. JPG وPNG وWebP حتى 25 ميغابايت داخل المتصفح.">
+  <link rel="canonical" href="https://plainframe.pages.dev/ar/resize/">
+  <link rel="alternate" hreflang="en" href="https://plainframe.pages.dev/resize/">
+  <link rel="alternate" hreflang="ar" href="https://plainframe.pages.dev/ar/resize/">
+  <link rel="alternate" hreflang="x-default" href="https://plainframe.pages.dev/resize/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Plainframe">
+  <meta property="og:title" content="تغيير مقاس الصورة بالبكسل أو بالنسبة | Plainframe">
+  <meta property="og:description" content="حدّد عرضًا وارتفاعًا بالبكسل أو نسبة مئوية، مع تثبيت نسبة الأبعاد افتراضيًا ومقاسات جاهزة. JPG وPNG وWebP حتى 25 ميغابايت داخل المتصفح.">
+  <meta property="og:url" content="https://plainframe.pages.dev/ar/resize/">
+  <meta property="og:image" content="https://plainframe.pages.dev/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Plainframe: a square frame mark on an off-white field">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121410" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/shared.js" defer></script>
+  <script src="/assets/js/resize.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ar/">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17"/><rect x="9.5" y="9.5" width="5" height="5" fill="currentColor" stroke="none"/></svg>
+        <span>Plainframe</span>
+      </a>
+      <nav class="site-nav" aria-label="التنقل الرئيسي">
+        <a href="/ar/compress/">ضغط</a>
+        <a href="/ar/resize/" aria-current="page">تغيير المقاس</a>
+        <a href="/ar/crop/">قص</a>
+        <a href="/ar/convert/">تحويل</a>
+      </nav>
+      <a class="lang-switch" href="/resize/" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <div class="page-head">
+        <p class="eyebrow">تغيير المقاس</p>
+        <h1>غيّر مقاس الصورة إلى المقاس الذي تحتاجه</h1>
+        <p class="lede">أدخل القياس بالبكسل أو بالنسبة المئوية. تبقى نسبة الأبعاد مثبتة إلا إذا ألغيتها. يتم تغيير المقاس في هذه النافذة، فلا رفع ولا تعديل على الملف الأصلي.</p>
+      </div>
+      <section class="panel" data-tool="resize" aria-label="الأداة">
+        <div class="dropzone" data-drop>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 16.5V4"/><path d="M7.5 8.5L12 4l4.5 4.5"/><path d="M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg>
+          <p class="drop-title">أفلت صورة هنا</p>
+          <p class="drop-hint">JPG أو PNG أو WebP · حتى 25 ميغابايت</p>
+          <button class="btn btn-secondary" type="button" data-pick>اختيار ملف</button>
+          <input class="visually-hidden" type="file" data-files accept="image/jpeg,image/png,image/webp">
+        </div>
+        <p class="file-facts" data-file-meta></p>
+        <div class="controls controls-split">
+          <fieldset>
+            <legend>الأبعاد</legend>
+            <div class="segmented">
+              <label><input type="radio" name="resize-unit" value="px" checked> بكسل</label>
+              <label><input type="radio" name="resize-unit" value="percent"> نسبة مئوية</label>
+            </div>
+            <div class="input-row" data-pixel-fields>
+              <div class="field">
+                <label for="resize-width">العرض (بكسل)</label>
+                <input type="number" id="resize-width" data-width min="1" max="12000" step="1" inputmode="numeric">
+              </div>
+              <div class="field">
+                <label for="resize-height">الارتفاع (بكسل)</label>
+                <input type="number" id="resize-height" data-height min="1" max="12000" step="1" inputmode="numeric">
+              </div>
+            </div>
+            <div class="field" data-percent-field hidden>
+              <label for="resize-percent">المقياس (%)</label>
+              <input type="number" id="resize-percent" data-percent min="1" max="400" step="1" value="100" inputmode="numeric">
+            </div>
+            <p class="check">
+              <input type="checkbox" id="resize-lock" data-lock checked>
+              <label for="resize-lock">تثبيت نسبة العرض إلى الارتفاع</label>
+            </p>
+            <p class="hint">أكبر مقاس للإخراج: 12000 بكسل في الجانب.</p>
+          </fieldset>
+          <fieldset>
+            <legend>مقاسات جاهزة</legend>
+            <div class="field">
+              <label for="resize-preset">مقاسات جاهزة</label>
+              <select id="resize-preset" data-preset>
+                <option value="original">الحجم الأصلي</option>
+                <option value="1080x1080">منشور مربع — 1080 × 1080</option>
+                <option value="1080x1350">منشور طولي — 1080 × 1350</option>
+                <option value="1080x1920">ستوري — 1080 × 1920</option>
+                <option value="1920x1080">16:9 — 1920 × 1080</option>
+                <option value="1200x630">معاينة رابط — 1200 × 630</option>
+                <option value="800x800">مربع صغير — 800 × 800</option>
+              </select>
+            </div>
+          </fieldset>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-download disabled>تنزيل الصورة</button>
+          <button class="btn btn-secondary" type="button" data-reset disabled>إعادة الضبط</button>
+        </div>
+        <p class="status" data-status role="status" aria-live="polite"></p>
+        <p class="status status-error" data-error role="alert" hidden></p>
+        <section class="results" aria-label="المعاينة">
+          <div class="results-head">
+            <h3>المعاينة</h3>
+          </div>
+          <div class="preview-frame">
+            <p class="empty-state" data-empty>لا توجد صورة بعد. أضف صورة أعلاه وستظهر المعاينة هنا.</p>
+            <canvas data-preview hidden role="img" aria-label="المعاينة"></canvas>
+          </div>
+          <p class="preview-caption" data-caption></p>
+        </section>
+      </section>
+      <p class="note">المعاينة تعرض بكسلات الإخراج الفعلية، والحجم أسفلها مقيس بترميز الملف لا مقدَّرًا.</p>
+      <section class="section" aria-labelledby="steps-heading">
+        <div class="section-head">
+          <h2 id="steps-heading">طريقة الاستخدام</h2>
+        </div>
+        <ol class="steps">
+          <li>أفلت صورة في اللوحة أو استخدم زر «اختيار ملف».</li>
+          <li>اكتب العرض بالبكسل، أو انتقل إلى «نسبة مئوية» لتحجيم الصورة كاملة.</li>
+          <li>اترك «تثبيت نسبة العرض إلى الارتفاع» مفعّلًا للحفاظ على الشكل، أو ألغِه لضبط الجانبين بنفسك.</li>
+          <li>راجع المعاينة وحجم الملف الناتج، ثم نزّل الصورة.</li>
+        </ol>
+      </section>
+      <section class="section" aria-labelledby="faq-heading">
+        <div class="section-head">
+          <h2 id="faq-heading">أسئلة</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>هل يمكن تكبير الصورة؟</summary>
+            <div class="faq-body"><p>نعم، حتى 12000 بكسل في أطول جانب. التكبير يضيف بكسلات لا تفاصيل، لذا قد تبدو الصور الفوتوغرافية أقل حدة.</p></div>
+          </details>
+          <details>
+            <summary>ما فائدة المقاسات الجاهزة؟</summary>
+            <div class="faq-body"><p>هي المقاسات التي تتوقعها المنصات الشائعة: 1080 × 1080 لمنشور مربع، و1080 × 1350 لمنشور طولي، و1080 × 1920 للستوري، و1920 × 1080 لإطار بنسبة 16:9، و1200 × 630 لمعاينة الرابط.</p></div>
+          </details>
+          <details>
+            <summary>هل تبقى الشفافية بعد تغيير المقاس؟</summary>
+            <div class="faq-body"><p>نعم في PNG وWebP. أما JPG فلا يدعم الشفافية، لذلك تصبح المناطق الشفافة بيضاء.</p></div>
+          </details>
+          <details>
+            <summary>ماذا يحدث لبيانات التعريف؟</summary>
+            <div class="faq-body"><p>المتصفح يعيد ترميز الصورة، فتُفقد بيانات EXIF وملفات تعريف الألوان المدمجة. أما اتجاه التصوير فيُطبَّق على البكسلات قبل التغيير، فتبقى صور الجوال بوضعها الصحيح.</p></div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="/ar/">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17"/><rect x="9.5" y="9.5" width="5" height="5" fill="currentColor" stroke="none"/></svg>
+          <span>Plainframe</span>
+        </a>
+        <p>أدوات صور تعمل داخل متصفحك. الملفات لا تفارق جهازك.</p>
+      </div>
+      <div>
+        <h2 class="footer-title">الأدوات</h2>
+        <ul class="footer-list">
+          <li><a href="/ar/compress/">ضغط</a></li>
+          <li><a href="/ar/resize/">تغيير المقاس</a></li>
+          <li><a href="/ar/crop/">قص</a></li>
+          <li><a href="/ar/convert/">تحويل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">الموقع</h2>
+        <ul class="footer-list">
+          <li><a href="/ar/about/">عن الموقع</a></li>
+          <li><a href="/ar/privacy/">الخصوصية</a></li>
+          <li><a href="/ar/terms/">الشروط</a></li>
+          <li><a href="/ar/contact/">التواصل</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p dir="ltr">© 2026 Plainframe</p>
+      <p>بلا حسابات. بلا رفع. بلا تحليلات.</p>
+    </div>
+  </footer>
+</body>
+</html>
