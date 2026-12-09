@@ -1,66 +1,73 @@
 # Plainframe launch checklist
 
-## 1. Send the latest files to GitHub
+Five short steps, in order. Each step says what to look for.
 
-The newest About and Contact titles are saved on this machine only.
+## 1. Make a Cloudflare account
+
+Cloudflare is free hosting. It copies the site from GitHub and serves it.
+
+1. Open `https://dash.cloudflare.com/sign-up`. Type your email and a password.
+2. Open the email from Cloudflare and click the link inside.
+
+## 2. Connect GitHub and go live
+
+A deploy is one copy of the site online.
+
+1. In the left menu, click **Workers & Pages**.
+2. Click **Create**, choose the **Pages** tab, click **Connect to Git**, then **Connect GitHub**.
+3. In the GitHub window: sign in, choose **Only select repositories**, pick `plainframe`, click **Install & Authorize**.
+4. In Cloudflare, click the repo `plainframe`. Click **Begin setup**.
+5. Fill the boxes like this:
+
+   | Box | What to type |
+   |---|---|
+   | Project name | `plainframe` |
+   | Production branch | `main` |
+   | Framework preset | None |
+   | Build command | leave empty |
+   | Build output directory | `/` |
+
+   The site needs no build. That is why two boxes stay empty.
+
+6. Click **Save and Deploy**. Wait about one minute.
+7. You see **Success** and an address such as `https://plainframe.pages.dev`.
+
+**If your address is different:** send it to me first. The sitemap, `robots.txt` and the share tags hold the old address.
+
+## 3. Look at the live site
+
+1. The four tools in the top menu open.
+2. A photo dropped on Compress comes back smaller.
+3. **العربية** turns the text right to left. **English** turns it back.
+4. A wrong address such as `/nope/` shows the Plainframe "not found" page.
+5. Your computer in dark mode turns the site dark.
+
+## 4. Check the headers
+
+Headers are short notes the site sends. The file `_headers` sets them.
+
+Paste this in a terminal. Change the address if yours is different.
 
 ```
-git add -A
-git commit -m "Make About and Contact titles more descriptive"
-git push origin main
+curl -s -o /dev/null -D - https://plainframe.pages.dev/ | grep -iE 'cache-control|content-security-policy|x-frame-options'
 ```
 
-Wait until GitHub shows the new commit on `main`.
+Three lines means the headers work. No terminal? Press **F12**, open **Network**, reload, click the page name, look in **Response Headers**.
 
-## 2. Put the site on Cloudflare Pages
+No lines? Tell me. The usual cause: `_headers` is not at the top of the repo.
 
-1. Open the Cloudflare dashboard. Go to **Workers & Pages**.
-2. Click **Create** → **Pages** → **Connect to Git**.
-3. Pick the repo `eyada9045-creator/plainframe`.
-4. Use these settings:
-   - Project name: `plainframe`
-   - Branch: `main`
-   - Framework preset: **None**
-   - Build command: leave empty
-   - Output directory: `/`
-5. Click **Save and Deploy**. Wait for the build to say **Success**.
+## 5. Tell Google, last of all
 
-The address should be `https://plainframe.pages.dev`.
-If Cloudflare gives a different address, change the domain in all pages, `sitemap.xml` and `robots.txt` before you tell Google about the site.
+1. Open `https://search.google.com/search-console`. Sign in.
+2. Click **Add property**, choose **URL prefix**, type `https://plainframe.pages.dev/`.
+3. Google asks for a small file on the site. Tell me and I will add it.
+4. Click **Verify**.
+5. Open **Sitemaps**, type `sitemap.xml`, click **Submit**.
+6. Open **URL Inspection**, paste `https://plainframe.pages.dev/`, click **Request indexing**.
 
-## 3. Test the live site
+Google needs a few days to list the site.
 
-Test the live address, not the local copy.
+## Before you share the site
 
-- **Pages open:** `/`, `/compress/`, `/resize/`, `/crop/`, `/convert/`, `/privacy/`, `/terms/`, `/about/`, `/contact/`, and the same nine under `/ar/`. No 404 errors.
-- **Each tool works:** compress, resize, crop and convert one real photo. Check the result preview and the download.
-- **Drag and drop works:** drop a photo on the drop zone in each tool.
-- **Errors are clear:** try a `.txt` file and a file over 25 MB.
-- **Arabic is right to left:** `/ar/` pages read right to left, and the language link switches between English and Arabic.
-- **Dark mode:** switch your system theme and check the colours.
-- **These files load:** `/robots.txt`, `/sitemap.xml`, `/site.webmanifest`, `/favicon.ico`.
-- **Headers are on:** in the browser developer tools, check that `content-security-policy` and `x-frame-options` appear in the response headers.
-- **Not found page:** open a wrong address, such as `/nope/`, and check the 404 page.
-- **No console errors:** open the developer console on each tool page.
-- **Mobile:** open one tool on a phone.
-
-## 4. Send the site to Google Search Console
-
-1. Open [Google Search Console](https://search.google.com/search-console).
-2. Add a **Domain** property for `plainframe.pages.dev`. Add the DNS record that Google shows, in Cloudflare DNS.
-   - If you cannot change DNS, add a **URL prefix** property instead and use the HTML tag method.
-3. Click **Verify**.
-4. Open **Sitemaps**. Type `sitemap.xml` and click **Submit**.
-   The full address is `https://plainframe.pages.dev/sitemap.xml`.
-5. Open **URL Inspection**. Paste `https://plainframe.pages.dev/` and click **Request indexing**.
-6. Do the same for the four tool pages:
-   - `https://plainframe.pages.dev/compress/`
-   - `https://plainframe.pages.dev/resize/`
-   - `https://plainframe.pages.dev/crop/`
-   - `https://plainframe.pages.dev/convert/`
-7. Wait. Indexing can take a few days. Check **Pages** after one week to find problems.
-
-## 5. Before you call it done
-
-- Change the placeholder email `hello@plainframe.example` to a real address on both Contact pages.
-- Keep the site cleaning up later: add a custom domain if you buy one, then update the domain in all pages, `sitemap.xml` and `robots.txt`, and add the new property in Search Console.
+- The Contact pages show a fake address, `hello@plainframe.example`. Give me a real one.
+- If you buy a domain name, tell me first. The address sits in every page and in `sitemap.xml`.
