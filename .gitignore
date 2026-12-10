@@ -1,2 +1,5 @@
 .DS_Store
 Thumbs.db
+
+# The new Plainframe site is a separate repository.
+/six/
